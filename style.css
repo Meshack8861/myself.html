@@ -1,0 +1,137 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background: linear-gradient(120deg,#18303a,#4196b3,#2c5364);
+    color:white;
+    min-height:100vh;
+    
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:bold;
+}
+.logo span{ color:#00f5ff; }
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+nav a:hover, .active{
+    color:#f0ec12;
+}
+
+/* HERO */
+.hero{
+    height:90vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    position:relative;
+}
+
+.hero-text{
+    text-align:center;
+    z-index:2;
+}
+
+.hero-text h1{
+    font-size:60px;
+}
+.hero-text span{
+    color:#00f5ff;
+}
+
+.hero-text p{
+    margin:15px 0;
+    opacity:0.8;
+}
+
+.btn{
+    padding:12px 30px;
+    background:#00f5ff;
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+.btn:hover{
+    transform:scale(1.1);
+    box-shadow:0 0 20px #00f5ff;
+}
+
+/* GLASS EFFECT */
+.glass-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border-radius:15px;
+    padding:30px;
+    max-width:600px;
+    margin:auto;
+    box-shadow:0 0 30px rgba(0,0,0,0.4);
+}
+
+/* PAGES */
+.page{
+    padding:80px 20px;
+    text-align:center;
+}
+
+.page h2{
+    font-size:40px;
+    margin-bottom:30px;
+}
+
+/* PROJECTS */
+.projects-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    padding:40px;
+}
+
+.project-card{
+    background:rgba(255,255,255,0.08);
+    padding:40px;
+    border-radius:15px;
+    transition:0.3s;
+    cursor:pointer;
+}
+.project-card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 20px #00f5ff;
+}
+
+/* FORM */
+.form input, .form textarea{
+    width:100%;
+    margin:10px 0;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+}
